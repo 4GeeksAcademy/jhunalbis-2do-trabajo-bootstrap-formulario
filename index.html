@@ -66,6 +66,7 @@
               </div>
             </div>
           </div>
+          
           <div class="row mb-3">
             <div class="col-md-6">
               <label for="firstName" class="form-label">First Name</label>
@@ -95,6 +96,70 @@
               <input type="text" class="form-control" id="zip" required />
             </div>
           </div>
+
+          <div class="row mb-3">
+            <div class="col-md-6">
+              <label class="form-label d-block">We accept:</label>
+              <div class="bg-secondary text-white p-2 rounded d-inline-block">
+                <div class="form-check form-check-inline">
+                  
+                    <input
+                      class="form-check-input"
+                      type="radio"
+                      name="pay"
+                      id="v"
+                      required
+                    />
+                    <label class="form-check-label" for="v"
+                      ><i class="fa-brands fa-cc-visa"></i
+                    ></label>
+                  </div>
+                  <div class="form-check form-check-inline">
+                    <input
+                      class="form-check-input"
+                      type="radio"
+                      name="pay"
+                      id="m"
+                    />
+                    <label class="form-check-label" for="m"
+                      ><i class="fa-brands fa-cc-mastercard"></i
+                    ></label>
+                  </div>
+
+                  <div class="form-check form-check-inline">
+                    <input
+                      class="form-check-input"
+                      type="radio"
+                      name="pay"
+                      id="v"
+                      required
+                    />
+                    <label class="form-check-label" for="v"
+                      ><i class="fa-brands fa-cc-diners-club"></i
+                    ></label>
+                  </div>
+                  <div class="form-check form-check-inline">
+                    <input
+                      class="form-check-input"
+                      type="radio"
+                      name="pay"
+                      id="m"
+                    />
+                    <label class="form-check-label" for="m"
+                      ><i class="fa-regular fa-credit-card fa-lg"></i
+                    ></label>
+                  </div>
+                </div>
+              </div>
+            </div>
+            <div class="col-md-6">
+              <label for="message" class="form-label">Message</label>
+              <textarea class="form-control" id="message" rows="3"></textarea>
+              <small class="text-muted">Add any notes here.</small>
+            </div>
+          </div>
+
+          <script src="script.js"></script>
         </div>
 
         <div class="card-footer d-flex justify-content-end gap-2 text-muted">
